@@ -1,0 +1,12 @@
+# Compilados C
+*.o
+*.obj
+*.exe
+*.out
+*.a
+*.so
+*.dll
+
+# Build
+freefire
+build/
